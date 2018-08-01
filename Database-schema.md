@@ -1,5 +1,4 @@
 # Database schema
-
 # `users`
 
 column name         |   data type      |     details
@@ -19,7 +18,6 @@ index on `session_token, unique: true`
 
 column name         |   data type       |    details
 --------------------|-----------------|-----------------------------:
-
 `id`                 | integer             | not null, primary key
 `name`                |  string              | not null
 `description`        |  string           | not null
@@ -39,7 +37,6 @@ index on `type`
 
 column name         |   data type        |   details
 --------------------|-----------------|--------------------------------------:
-
 `id`                 | integer               | not null
 `name`            |  string                 | not null
 `description`      |   string                | not null
