@@ -11,8 +11,8 @@ column name         |   data type      |     details
 `created_at`         | datetime                  | not null
 `updated_at`         | datetime                  | not null
 
-index on `username, unique: true`
-index on `session_token, unique: true`
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
 # `routes`
 
@@ -28,9 +28,9 @@ column name         |   data type       |    details
 `created_at`         |  datetime              | not null
 `updated_at`         |  datetime               | not null
 
-`user_id` references `users`
-index on `user_id`
-index on `type`
+* `user_id` references `users`
+* index on `user_id`
+* index on `type`
 
 
 # `workouts`
@@ -51,8 +51,8 @@ column name         |   data type        |   details
 `created_at`         | datetime                  | not null
 `updated_at`         |  datetime                 | not null
 
-`user_id` references `users`
-`route_id` references `route`
-index on `user_id`
-index on `route_id`
-index on `type`
+* `user_id` references `users`
+* `route_id` references `route`
+* index on `user_id`
+* index on `route_id`
+* index on `type`
