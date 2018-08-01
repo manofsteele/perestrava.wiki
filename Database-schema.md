@@ -1,4 +1,5 @@
-Database schema
+# Database schema
+
 # `users`
 
 column name            data type           details
