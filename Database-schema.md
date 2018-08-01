@@ -1,10 +1,9 @@
 # Database schema
 
+# `users`
 
-## `users`
-
-column name            data type           details
---------------------|:-----------------:|------------------------------:
+column name         |   data type      |     details
+--------------------|-----------------|------------------------------:
 `id`                 | integer               | not null, primary key
 `username`           | string                  | not null
 `email`              | string                  | not null, indexed, unique
@@ -18,8 +17,8 @@ index on `session_token, unique: true`
 
 # `routes`
 
-column name            data type           details
---------------------|:-----------------:|-----------------------------:
+column name         |   data type       |    details
+--------------------|-----------------|-----------------------------:
 
 `id`                 | integer             | not null, primary key
 `name`                |  string              | not null
@@ -38,8 +37,8 @@ index on `type`
 
 # `workouts`
 
-column name            data type           details
---------------------|:-----------------:|--------------------------------------:
+column name         |   data type        |   details
+--------------------|-----------------|--------------------------------------:
 
 `id`                 | integer               | not null
 `name`            |  string                 | not null
