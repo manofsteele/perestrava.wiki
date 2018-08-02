@@ -1,4 +1,8 @@
 Sample state
+
+This is *extremely* rough, as I don't really understand this yet. It will likely be scrapped and restarted from scratch.
+
+
 ```
 {
   entities: {
