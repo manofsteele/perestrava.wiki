@@ -17,24 +17,24 @@
 
 * `/` -- `Splash`
 
-* SessionFormContainer
+* `SessionFormContainer`
 
-** `/login` -- `SessionForm` 
+* * `/login` -- `SessionForm` 
  
-** `/signup` -- `SessionForm`
+* * `/signup` -- `SessionForm`
 
-* WorkoutContainer
+* `WorkoutContainer`
 
-** `/workouts` - All a user's workouts
+* * `/workouts` - All a user's workouts
 
 * * * `/workouts/new` -- create a new workout
 
 * * * `/workouts/:workoutId` -- a single workout 
 
 
-* RouteContainer
+* `RouteContainer`
 
-** `routes`
+* * `routes`
 
 * * * `routes/new` 
 
