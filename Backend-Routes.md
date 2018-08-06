@@ -6,12 +6,13 @@ Backend Routes
 
 # `users`
 
-`GET /api/users/:userId` -- gets user's profile page, with feed and stats
+`GET /api/users/:userId` -- gets user's profile page, with feed and stats 
 `POST /api/users` -- create new user
 
 # `session`
 
 `POST /api/session` -- create new session 
+
 `DELETE /api/session` -- logout
 
 # `routes`
