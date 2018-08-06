@@ -6,7 +6,7 @@ Backend Routes
 
 # `users`
 
-* `GET /api/users/:userId` -- gets user's profile page, with feed and stats 
+* `GET /api/users/:user_id` -- gets user's profile page, with feed and stats 
 
 * `POST /api/users` -- create new user
 
@@ -20,11 +20,11 @@ Backend Routes
 
 * `GET /api/routes` -- gets user's routes 
 
-* `GET /api/route` -- gets a single route 
+* `GET /api/route/:route_id` -- gets a single route 
 
 * `POST /api/routes` -- create new route 
 
-* `DELETE /api/routes` -- delete route 
+* `DELETE /api/routes/:route_id` -- delete route 
 
 # `workouts`
 
@@ -32,8 +32,8 @@ Backend Routes
 
 * `POST /api/workouts` -- create new workout 
 
-`GET /api/workout` -- gets a single workout 
+`GET /api/workout/:workout_id` -- gets a single workout 
 
-`PATCH /api/workout` -- edit a workout
+`PATCH /api/workout/:workout_id` -- edit a workout
 
-`DELETE /api/workouts` -- delete workout 
+`DELETE /api/workouts/:workout_id` -- delete workout 
