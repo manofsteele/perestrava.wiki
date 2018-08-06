@@ -9,31 +9,25 @@ main page here
 `Footer`
 
 
-* `/`
+* `/` -- `Splash`
 
-*  `Splash`
-
-* `/login`
-
-* `SessionForm` 
+* `/login` -- `SessionForm` 
  
-* `/signup`
-
-* `SessionForm`
+* `/signup` -- `SessionForm`
 
 * `/workouts` - All a user's workouts
 
-* `/workouts/new` -- create a new workout
+* * `/workouts/new` -- create a new workout
 
-* `/workouts/:workoutId` -- a single workout 
+* * `/workouts/:workoutId` -- a single workout 
 
 
 
 * `routes`
 
-* `routes/new` 
+* * `routes/new` 
 
-* `routes/:routeId`
+* * `routes/:routeId`
 
 
 
