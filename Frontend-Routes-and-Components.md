@@ -13,28 +13,28 @@ main page here
 
 *  `Splash`
 
-*`/login`
+* `/login`
 
-** `SessionForm` 
+* `SessionForm` 
  
 * `/signup`
 
-** `SessionForm`
+* `SessionForm`
 
-`/workouts` - All a user's workouts
+* `/workouts` - All a user's workouts
 
-`/workouts/new` -- create a new workout
+* `/workouts/new` -- create a new workout
 
-`/workouts/:workoutId` -- a single workout 
-
-
-
-`routes`
-
-`routes/new` 
-
-`routes/:routeId`
+* `/workouts/:workoutId` -- a single workout 
 
 
 
-`users:userId` -- A user's profile page 
+* `routes`
+
+* `routes/new` 
+
+* `routes/:routeId`
+
+
+
+* `users:userId` -- A user's profile page 
