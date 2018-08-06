@@ -2,35 +2,35 @@ Backend Routes
 
 # `HTML`
 
-`GET /StaticPagesController/root`
+* `GET /StaticPagesController/root`
 
 # `users`
 
-`GET /api/users/:userId` -- gets user's profile page, with feed and stats 
+* `GET /api/users/:userId` -- gets user's profile page, with feed and stats 
 
-`POST /api/users` -- create new user
+* `POST /api/users` -- create new user
 
 # `session`
 
-`POST /api/session` -- create new session 
+* `POST /api/session` -- create new session 
 
-`DELETE /api/session` -- logout
+* `DELETE /api/session` -- logout
 
 # `routes`
 
-`GET /api/routes` -- gets user's routes 
+* `GET /api/routes` -- gets user's routes 
 
-`GET /api/route` -- gets a single route 
+* `GET /api/route` -- gets a single route 
 
-`POST /api/routes` -- create new route 
+* `POST /api/routes` -- create new route 
 
-`DELETE /api/routes` -- delete route 
+* `DELETE /api/routes` -- delete route 
 
 # `workouts`
 
-`GET /api/workouts` -- gets user's workouts 
+* `GET /api/workouts` -- gets user's workouts 
 
-`POST /api/workouts` -- create new workout 
+* `POST /api/workouts` -- create new workout 
 
 `GET /api/workout` -- gets a single workout 
 
