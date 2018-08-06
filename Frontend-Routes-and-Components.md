@@ -13,25 +13,32 @@
   `Footer`
 
 
+#Routes 
+
 * `/` -- `Splash`
 
-* `/login` -- `SessionForm` 
+* SessionFormContainer
+
+** `/login` -- `SessionForm` 
  
-* `/signup` -- `SessionForm`
+** `/signup` -- `SessionForm`
 
-* `/workouts` - All a user's workouts
+* WorkoutContainer
 
-* * `/workouts/new` -- create a new workout
+** `/workouts` - All a user's workouts
 
-* * `/workouts/:workoutId` -- a single workout 
+* * * `/workouts/new` -- create a new workout
+
+* * * `/workouts/:workoutId` -- a single workout 
 
 
+* RouteContainer
 
-* `routes`
+** `routes`
 
-* * `routes/new` 
+* * * `routes/new` 
 
-* * `routes/:routeId`
+* * * `routes/:routeId`
 
 
 
