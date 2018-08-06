@@ -2,11 +2,11 @@
 
 Perestrava, a Strava clone, lets users keep track of their fitness, by logging their workouts and saving favorite biking or running routes.
 
-## 1. Hosting on Heroku (08/07/2018)
+### ## 1. Hosting on Heroku (08/07/2018)
 
-## 2. New account creation, login, and guest/demo login
+### ## 2. New account creation, login, and guest/demo login
 
-## 3. Feature 1: Creating Routes
+### ## 3. Feature 1: Creating Routes
 
 ## 4. Feature 2: Saving Workouts
 
