@@ -15,24 +15,34 @@ Perestrava, a Strava clone, lets users keep track of their fitness, by logging t
 
 ### 3. Feature 1: Creating Routes (08/10/2018, 2 days)
 
+* CRUD activity: 
+  * (C): Logged-in users can create route using map
+  * (R): Clicking route in user's feed leads to a show page for route
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Feature 2: Saving Workouts (08/15/2018, 2 days)
-
+* CRUD activity: 
+  * (C): Logged-in user can create workout manually using a form (no GPS available on desktop)
+  * (U): allow user editing of workout data (description definitely, maybe others) 
+* optionally pick a route for activity, pre-populating some fields
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Feature 3: Workout Feed (08/17/2018, 2 days)
-
+* CRUD activity:
+  * Allow creation (C), deletion (D) of workout and editing (U) of description
+  * (R) Scrolling feed of logged-in current user's activities appears in view
+  * (R) Activities in feed each link to show page for that activity
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 6. Feature 4: Workout Stats/Totals (08/18/2018, 1 days)
-
+* Calculate total workout times and distances from table information
+* Display total for last week on main page next to feed 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
