@@ -32,8 +32,8 @@ Backend Routes
 
 * `POST /api/workouts` -- create new workout 
 
-`GET /api/workout/:workout_id` -- gets a single workout 
+* `GET /api/workout/:workout_id` -- gets a single workout 
 
-`PATCH /api/workout/:workout_id` -- edit a workout
+* `PATCH /api/workout/:workout_id` -- edit a workout
 
-`DELETE /api/workouts/:workout_id` -- delete workout 
+* `DELETE /api/workouts/:workout_id` -- delete workout 
