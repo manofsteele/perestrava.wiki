@@ -1,22 +1,24 @@
-Backend Routes
+# Backend Routes
 
-# `HTML`
+## `HTML`
 
 * `GET /StaticPagesController/root`
 
-# `users`
+# API Endpoints
+
+## `users`
 
 * `GET /api/users/:user_id` -- gets user's profile page, with feed and stats 
 
 * `POST /api/users` -- create new user
 
-# `session`
+## `session`
 
 * `POST /api/session` -- create new session 
 
 * `DELETE /api/session` -- logout
 
-# `routes`
+## `routes`
 
 * `GET /api/routes` -- gets user's routes 
 
@@ -26,7 +28,7 @@ Backend Routes
 
 * `DELETE /api/routes/:route_id` -- delete route 
 
-# `workouts`
+## `workouts`
 
 * `GET /api/workouts` -- gets user's workouts 
 
