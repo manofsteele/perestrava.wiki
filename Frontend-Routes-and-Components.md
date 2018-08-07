@@ -2,15 +2,16 @@
 
 # Frontend routes
 
-  `Root`
 
-  `App`
+`Root`
 
-  main page here
+    `App`
 
-  `Navbar`
+      main page here
 
-  `Footer`
+      `Navbar`
+
+      `Footer`
 
 
 # Routes 
