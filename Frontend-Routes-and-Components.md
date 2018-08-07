@@ -1,46 +1,53 @@
-### Frontend Routes and Components
+# Frontend Routes and Components
 
-# Frontend routes
+## Frontend routes
 
+### Component Hierarchy 
 
-`Root`
+* `Root`
 
-    `App`
+  * `App`
 
-      main page here
+  * `MainPage`  -- all components below go in here
 
-      `Navbar`
+  * `Navbar`
 
-      `Footer`
-
-
-# Routes 
-
-* `/` -- `Splash`
-
-* `SessionFormContainer`
-
-  * `/login` -- `SessionForm` 
- 
-  * `/signup` -- `SessionForm`
-
-* `WorkoutContainer`
-
-  * `/workouts` - All a user's workouts
-
-    * `/workouts/new` -- create a new workout
- 
-    * `/workouts/:workoutId` -- a single workout 
+  * `Footer`
 
 
-* `RouteContainer`
+### Routes, with subsidiary components
 
-  * `routes`
+* `/`
+  * `Splash` -- splash page 
+* `/login` -- Existing user sign-in page
+  * `SessionFormContainer`
+    * `SessionForm` 
+* `/signup` -- New user signup page
+  * `SessionFormContainer`
+    * `SessionForm` 
+* `/users:userId` -- A user's profile page, with feed and stats
+  * `FeedContainer` 
+    * `FeedItem`
+  * `StatsContainer`
+    * `Stats`
+* `/workouts` - show all a user's workouts
+  * `WorkoutIndexContainer`
+    * `WorkoutIndexItem`
+* `/workouts/new` -- create a new workout
+  * `WorkoutFormContainer`
+    * `WorkoutForm`
+* `/workouts/:workoutId` -- show single workout info 
+  * `WorkoutContainer`
+    * `Workout`
+* `routes` -- show all routes
+  * `RouteIndexContainer`
+    * `RouteIndexItem`
+* `routes/new` -- create new route
+  * `NewRouteContainer`
+    * `NewRouteCreator`
+* `routes/:routeId` -- show single route info
+  * `RouteContainer`
+    * `Route`
 
-    * `routes/new` 
-
-    * `routes/:routeId`
 
 
-
-* `users:userId` -- A user's profile page 
