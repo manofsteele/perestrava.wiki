@@ -7,11 +7,8 @@
 * `Root`
 
   * `App`
-
-  * `MainPage`  -- all components below go in here
-
   * `Navbar`
-
+  * `MainPage`  -- all components below go in here
   * `Footer`
 
 
